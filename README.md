@@ -51,7 +51,7 @@ I am familiar with the Software Development Life Cycle (SDLC) and understand how
 
 ### 💼 Experience
 
-**Frontend Developer** — *Tech Tech Pvt. Ltd., Pune* | Feb 2026 – Present
+**jr. Software Engineer** — *Tech Tech Pvt. Ltd., Pune* | Feb 2026 – Present
 * Contributed to the development and enhancement of a scalable enterprise management web application using **Next.js**, **TypeScript**, **Tailwind CSS**, and **REST APIs**
 * Developed responsive and reusable UI components, implemented new features, and enhanced the user experience while following modern frontend development practices
 * Performed unit testing, debugging, and issue resolution to improve application stability, performance, and code quality
